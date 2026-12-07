@@ -1,157 +1,213 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Brasa Dourada - Natal com Peixe Assado | Vila Piçarreira</title>
+<title>Brasa Dourada — Peixe Assado na Brasa | Vila Piçarreira</title>
+<meta name="description" content="Brasa Dourada — Peixe assado na brasa, Tambaqui sem espinha. Sábados, domingos e feriados na Estrada de Ribamar, km 14, Vila Piçarreira. Peça pelo WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#FFFBF5;color:#222;padding-bottom:130px;overflow-x:hidden}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--verde:#0F2E22;--verde2:#14532D;--dourado:#C9A227;--dourado-claro:#FDE68A;--creme:#FAF6EF;--vinho:#7A1E1E;--cinza:#64748B}
+body{background:var(--creme);color:#1E293B;font-family:'Inter',Arial,sans-serif;padding-bottom:150px;overflow-x:hidden}
+h1,h2,h3{font-family:'Playfair Display',serif}
 
-/* ANIMAÇÕES NATAL */
-@keyframes subir{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
-@keyframes pulsar{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}70%{box-shadow:0 0 0 14px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
-@keyframes pisca{0%,100%{opacity:1}50%{opacity:.3}}
-@keyframes fogo{0%,100%{transform:scale(1)}50%{transform:scale(1.2)}}
-@keyframes neve{0%{transform:translateY(-10px) translateX(0);opacity:1}100%{transform:translateY(500px) translateX(30px);opacity:0}}
-@keyframes pop{0%{transform:scale(1)}50%{transform:scale(1.4)}100%{transform:scale(1)}}
+/* ===== ANIMAÇÕES PREMIUM ===== */
+@keyframes subir{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes flutuar{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes pisca{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.85)}}
+@keyframes neve{0%{transform:translateY(-10px) translateX(0);opacity:0}10%{opacity:1}100%{transform:translateY(520px) translateX(28px);opacity:0}}
+@keyframes fogo{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}
 @keyframes balanco{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+@keyframes pulsar{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+@keyframes brilho{0%{background-position:-200px}100%{background-position:200px}}
+@keyframes pop{0%{transform:scale(1)}50%{transform:scale(1.45)}100%{transform:scale(1)}}
+@keyframes balao{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-6px) rotate(1deg)}}
 
-header{position:relative;background:linear-gradient(rgba(0,0,0,.55),rgba(120,0,0,.45)),url('https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=1000') center/cover;height:480px;display:flex;align-items:flex-end;overflow:hidden}
-.header-box{padding:22px;width:100%;position:relative;z-index:2}
-.header-box h1{font-size:38px;color:#FBBF24;letter-spacing:1px;text-shadow:0 3px 12px rgba(0,0,0,.8);animation:subir .6s ease}
-.header-box p{color:#fff;margin-top:6px}
-.luzes{display:flex;gap:8px;margin-bottom:12px;font-size:22px}
+/* ===== TOPO ===== */
+header{position:relative;background:linear-gradient(180deg,rgba(15,46,34,.75),rgba(15,46,34,.55)),url('https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=1200') center/cover;min-height:520px;display:flex;align-items:flex-end;overflow:hidden}
+.neve{position:absolute;inset:0;pointer-events:none;z-index:1}
+.neve i{position:absolute;top:-12px;color:#fff;animation:neve linear infinite}
+.header-box{padding:24px;width:100%;position:relative;z-index:2;padding-bottom:38px}
+.luzes{display:flex;gap:9px;margin-bottom:14px}
+.luzes span{font-size:18px}
 .luzes span:nth-child(odd){animation:pisca 1s infinite}
-.luzes span:nth-child(even){animation:pisca 1.3s infinite}
-.badge-natal{background:#B91C1C;color:#fff;padding:7px 14px;border-radius:20px;font-size:12px;font-weight:bold;display:inline-block;margin-top:10px;border:2px solid #FBBF24}
-.badge{background:#166534;color:#fff;padding:7px 14px;border-radius:20px;font-size:12px;font-weight:bold;display:inline-block;margin-top:8px;margin-left:5px}
-.neve{position:absolute;top:0;left:0;right:0;bottom:0;pointer-events:none;z-index:1}
-.neve i{position:absolute;top:-10px;color:#fff;font-size:14px;animation:neve linear infinite}
-section{padding:20px;position:relative;z-index:2}
-h2{margin-bottom:12px;color:#7F1D1D;font-size:22px}
-h2 span{color:#166534}
-.card{background:#fff;border-radius:18px;padding:12px;margin-bottom:14px;box-shadow:0 4px 14px rgba(0,0,0,.08);display:flex;gap:12px;align-items:center;animation:subir .5s ease both;border-left:5px solid #B91C1C;transition:.2s;position:relative}
-.card:nth-child(even){border-left-color:#166534}
+.luzes span:nth-child(even){animation:pisca 1.4s infinite}
+.selo-topo{display:inline-block;background:var(--dourado);color:#111;padding:6px 12px;border-radius:100px;font-size:11px;font-weight:800;letter-spacing:.8px;text-transform:uppercase}
+.header-box h1{font-size:44px;line-height:1;color:#fff;margin:12px 0 8px;text-shadow:0 4px 20px rgba(0,0,0,.6)}
+.header-box h1 em{color:var(--dourado-claro);font-style:normal}
+.sub{color:#E7E5E4;font-size:15px;line-height:1.5;max-width:340px}
+.info-topo{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.info-topo span{background:rgba(255,255,255,.95);color:#111;padding:7px 11px;border-radius:100px;font-size:12px;font-weight:700}
+.fogo{animation:fogo 1.1s infinite;display:inline-block}
+.guirlanda{position:absolute;top:14px;right:14px;font-size:34px;animation:balanco 2.4s infinite;z-index:3;filter:drop-shadow(0 4px 10px rgba(0,0,0,.4))}
+
+/* ===== BALÕES FLUTUANTES ===== */
+.balao{position:absolute;background:#fff;color:#111;padding:10px 13px;border-radius:16px;border-bottom-left-radius:4px;font-size:12px;font-weight:700;box-shadow:0 10px 28px rgba(0,0,0,.22);animation:balao 2.8s ease-in-out infinite;z-index:4;line-height:1.3}
+.balao b{color:var(--vinho)}
+.balao-1{top:96px;right:16px;max-width:175px}
+.balao-1::after{content:'';position:absolute;bottom:-6px;left:18px;width:12px;height:12px;background:#fff;transform:rotate(45deg)}
+.balao-2{top:182px;right:16px;background:var(--verde);color:#fff;animation-delay:.6s}
+.balao-2 b{color:var(--dourado-claro)}
+
+/* ===== SEÇÕES ===== */
+section{padding:22px;max-width:720px;margin:0 auto}
+.faixa{margin:-22px 18px 0;background:#fff;border:1px solid #E7E5E4;border-radius:18px;padding:16px;display:flex;gap:14px;box-shadow:0 12px 30px rgba(0,0,0,.08);position:relative;z-index:5;animation:subir .5s ease}
+.faixa div{flex:1;text-align:center}
+.faixa b{display:block;font-size:18px;color:var(--verde)}
+.faixa span{font-size:11px;color:var(--cinza);text-transform:uppercase;letter-spacing:.6px;font-weight:700}
+.destaque{background:linear-gradient(135deg,#0F2E22,#14532D);color:#fff;padding:22px;border-radius:20px;text-align:center;margin:20px 0;border:1px solid rgba(201,162,39,.5);position:relative;overflow:hidden}
+.destaque::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(201,162,39,.25),transparent);background-size:200px 100%;animation:brilho 2.8s infinite}
+.destaque h2{color:#fff;font-size:24px}
+.destaque p{color:#E7E5E4;font-size:14px;line-height:1.5;margin-top:8px}
+.destaque .cta{color:var(--dourado-claro);font-weight:800}
+h2{font-size:24px;color:var(--verde);margin-bottom:6px}
+.subtitulo{font-size:13px;color:var(--cinza);margin-bottom:16px;line-height:1.5}
+
+/* ===== CARDS ===== */
+.card{background:#fff;border:1px solid #EDE9E0;border-radius:20px;padding:14px;margin-bottom:14px;display:flex;gap:13px;align-items:center;animation:subir .5s ease both;box-shadow:0 6px 18px rgba(0,0,0,.05);position:relative;transition:.2s}
 .card:active{transform:scale(.98)}
-.card img{width:88px;height:88px;object-fit:cover;border-radius:14px}
-.card h3{font-size:16px;color:#111}
-.card p{font-size:13px;color:#666}
-.preco{font-weight:bold;color:#B91C1C}
-.selo-natal{position:absolute;top:-8px;right:10px;background:#FBBF24;color:#7F1D1D;font-size:10px;font-weight:bold;padding:3px 8px;border-radius:12px;transform:rotate(3deg)}
+.card img{width:92px;height:92px;object-fit:cover;border-radius:14px}
+.card h3{font-size:17px;line-height:1.2;color:#111}
+.card p{font-size:13px;color:var(--cinza);line-height:1.4;margin-top:4px}
+.preco{font-weight:800;color:var(--vinho);margin-top:5px;font-size:13px}
+.selo{position:absolute;top:-9px;right:12px;background:var(--dourado);color:#111;font-size:10px;font-weight:800;padding:4px 9px;border-radius:100px;letter-spacing:.4px;box-shadow:0 4px 12px rgba(0,0,0,.15)}
 .qtd{display:flex;gap:8px;align-items:center;margin-left:auto}
-.qtd button{width:36px;height:36px;border-radius:50%;border:none;background:#B91C1C;color:#fff;font-size:22px}
-.qtd button:last-child{background:#166534}
-.qtd b{font-size:17px;animation:pop .2s ease}
+.qtd button{width:38px;height:38px;border-radius:50%;border:1px solid #E2E8F0;background:#F8FAFC;color:#111;font-size:22px;font-weight:700}
+.qtd button:last-child{background:var(--verde);color:#fff;border-color:var(--verde)}
+.qtd b{font-size:17px;min-width:18px;text-align:center;animation:pop .2s ease}
 .qtd button:active{transform:scale(.9)}
-.info{background:linear-gradient(135deg,#7F1D1D,#991B1B);color:#fff;padding:18px;border-radius:18px;line-height:1.7;font-size:14px;border:3px solid #FBBF24}
-.info b{color:#FDE68A}
-.barra{position:fixed;bottom:0;left:0;right:0;background:#111;color:#fff;padding:14px;text-align:center;border-top:3px solid #FBBF24;z-index:10}
-.barra button{background:#25D366;color:#fff;border:0;padding:15px;border-radius:14px;font-weight:bold;font-size:17px;width:100%;margin-top:8px;animation:pulsar 2s infinite}
-input,select{width:100%;padding:13px;border-radius:12px;border:1.5px solid #FECACA;margin-top:10px;font-size:15px;background:#fff}
-input:focus{border-color:#B91C1C;outline:none}
-.erro{color:#DC2626;font-size:13px;margin-top:6px;display:none;font-weight:bold}
-.destaque{background:linear-gradient(135deg,#166534,#14532D);color:#fff;padding:20px;border-radius:18px;text-align:center;margin:20px;border:3px dashed #FBBF24;position:relative;overflow:hidden}
-.destaque span{color:#FDE68A;font-size:20px;font-weight:bold}
-.fogo{font-size:24px;display:inline-block;animation:fogo 1.1s infinite}
-.gorro{display:inline-block;animation:balanco 2s infinite}
+
+/* ===== FORM ===== */
+label{font-size:12px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:var(--verde)}
+input,select{width:100%;padding:14px;border-radius:13px;border:1.5px solid #E2E8F0;margin-top:8px;font-size:15px;background:#fff;font-family:inherit}
+input:focus,select:focus{border-color:var(--dourado);outline:none;box-shadow:0 0 0 3px rgba(201,162,39,.15)}
+.erro{color:#DC2626;font-size:13px;margin-top:6px;display:none;font-weight:700}
+.aviso{font-size:13px;color:#166534;margin-top:10px;font-weight:700;background:#F0FDF4;border:1px solid #BBF7D0;padding:11px;border-radius:12px}
+.info{background:var(--verde);color:#fff;padding:20px;border-radius:20px;line-height:1.7;font-size:14px}
+.info b{color:var(--dourado-claro)}
+.btn-sec{display:block;text-align:center;padding:14px;border-radius:14px;text-decoration:none;font-weight:800;margin-top:12px}
+.btn-insta{background:var(--dourado);color:#111}
+.btn-maps{background:#fff;color:var(--verde);border:1.5px solid #E2E8F0}
+
+/* ===== BARRA FIXA ===== */
+.barra{position:fixed;bottom:0;left:0;right:0;background:#0F2E22;color:#fff;padding:14px 16px 18px;text-align:center;border-top:2px solid var(--dourado);z-index:20}
+.barra small{color:#D6D3D1;font-size:12px}
+.barra button{background:#25D366;color:#fff;border:0;padding:15px;border-radius:14px;font-weight:800;font-size:16px;width:100%;margin-top:8px;animation:pulsar 2s infinite}
+footer{text-align:center;padding:18px;color:#94A3B8;font-size:12px;line-height:1.6}
 </style>
 </head>
 <body>
 
 <header>
 <div class="neve" id="neve"></div>
+<div class="guirlanda">🎄</div>
+<div class="balao balao-1">⭐ <b>Tambaqui sem espinha</b><br>o mais pedido da casa</div>
+<div class="balao balao-2">⏱️ Pedido em <b>30 segundos</b></div>
+
 <div class="header-box">
 <div class="luzes"><span>🔴</span><span>🟢</span><span>🟡</span><span>🔴</span><span>🟢</span><span>🟡</span><span>🔴</span><span>🟢</span><span>🟡</span><span>🔴</span></div>
-<h1><span class="gorro">🎅</span> BRASA <span style="color:#fff">DOURADA</span></h1>
-<p>🔥 Peixe assado na Brasa - Especial de Natal</p>
-<p>🐟 Cortes selecionados e Tambaqui já SEM ESPINHA</p>
-<span class="badge-natal">🎄 NATAL NA BRASA - ENCOMENDE JÁ</span>
-<span class="badge">⭐ SÁB, DOM E FERIADOS</span>
+<span class="selo-topo">✦ Especial de Natal ✦</span>
+<h1>BRASA <em>DOURADA</em></h1>
+<p class="sub">Peixe assado na brasa, com cortes selecionados e Tambaqui já sem espinha. <span class="fogo">🔥</span></p>
+<div class="info-topo"><span>⭐ 4,9 de avaliação</span><span>📍 Vila Piçarreira</span></div>
 </div>
 </header>
 
+<section>
+<div class="faixa">
+<div><b>Sáb • Dom</b><span>e feriados</span></div>
+<div><b>Na brasa</b><span>feito na hora</span></div>
+<div><b>Sem taxa</b><span>pedido direto</span></div>
+</div>
+
 <div class="destaque">
-🎄 <b>Ceia de Natal sem stress!</b><br>
-Peça seu Tambaqui assado e garanta sua ceia.<br>
-<span>🔥 Na brasa, fresquinho, na hora.</span><br>
-<small>Encomendas abertas - Sáb, Dom e Feriados • Não fique sem o seu!</small>
+<h2>🎄 Ceia de Natal sem estresse</h2>
+<p>Garanta o seu Tambaqui assado para a ceia. Encomende com antecedência e evite ficar sem o seu. <span class="cta">As encomendas de Natal já estão abertas.</span></p>
 </div>
 
-<section>
-<h2>🐟 <span>1.</span> Escolha seu peixe de Natal</h2>
-<p style="font-size:13px;color:#666;margin-bottom:12px">O peixe é o prato principal da sua ceia. Toque em + para adicionar. Acompanha farofa, vinagrete e limão.</p>
+<h2>1. Escolha o seu peixe</h2>
+<p class="subtitulo">Toque em <b>+</b> para adicionar. Todos acompanham farofa, vinagrete e limão.</p>
 <div id="lista"></div>
-<div id="erro-peixe" class="erro">⚠️ Escolha pelo menos 1 peixe para continuar.</div>
+<div id="erro-peixe" class="erro">⚠️ Escolha pelo menos um peixe para continuar.</div>
 
-<h2 style="margin-top:20px">📝 <span>2.</span> Seus dados</h2>
-<label style="font-size:13px;font-weight:bold">Como vai ser? *</label>
+<h2 style="margin-top:24px">2. Seus dados</h2>
+<p class="subtitulo">Preencha para finalizar. O pedido chega pronto no WhatsApp da loja.</p>
+
+<label for="tipo">Como será a entrega? *</label>
 <select id="tipo" onchange="trocarTipo()">
-<option value="retirada">🏃 RETIRADA no local - Estrada de Ribamar km 14</option>
-<option value="entrega">🛵 ENTREGA - Vou informar meu endereço</option>
+<option value="retirada">🏃 Retirada no local — Estrada de Ribamar, km 14</option>
+<option value="entrega">🛵 Entrega — Vou informar o meu endereço</option>
 </select>
-<label style="margin-top:12px;display:block;font-size:13px;font-weight:bold">Seu nome *</label>
-<input id="nome" placeholder="Ex: Maria - Ceia de Natal">
-<div id="erro-nome" class="erro">⚠️ Coloque seu nome para finalizar.</div>
+
+<label for="nome" style="margin-top:14px;display:block">Seu nome *</label>
+<input id="nome" placeholder="Exemplo: Maria Silva" autocomplete="name">
+<div id="erro-nome" class="erro">⚠️ Informe o seu nome para finalizar o pedido.</div>
+
 <div id="bloco-endereco" style="display:none">
-<label style="margin-top:12px;display:block;font-size:13px;font-weight:bold">Endereço para entrega *</label>
-<input id="endereco" placeholder="Rua, número, bairro">
-<div id="erro-endereco" class="erro">⚠️ Para entrega, coloque seu endereço completo.</div>
+<label for="endereco" style="margin-top:14px;display:block">Endereço para entrega *</label>
+<input id="endereco" placeholder="Rua, número e bairro — Exemplo: Rua das Flores, 123, Piçarreira" autocomplete="street-address">
+<div id="erro-endereco" class="erro">⚠️ Para entrega, informe o endereço completo.</div>
 </div>
-<p id="aviso-retirada" style="font-size:13px;color:#15803d;margin-top:10px;font-weight:bold">✅ Retirada: Você busca na loja, não precisa colocar endereço.</p>
+<p id="aviso-retirada" class="aviso">✅ Retirada: você busca na loja. Não é necessário informar o endereço.</p>
 </section>
 
 <section>
-<h2>🎄 Onde estamos - Natal</h2>
+<h2>Onde estamos</h2>
 <div class="info">
-<b>📍 Endereço:</b> Estrada de Ribamar, km 14 - Vila Piçarreira<br>
-<b>⏰ Atendimento:</b> Sábado, Domingo e Feriados - Encomendas de Natal abertas!<br>
-<b>🐟 Peixes:</b> Anchova, Tainha, Tilápia e Tambaqui sem espinha<br>
-<b>🎅 Dica:</b> Encomende com antecedência, no Natal acaba rápido!<br>
+<b>📍 Endereço:</b> Estrada de Ribamar, km 14 — Vila Piçarreira<br>
+<b>⏰ Atendimento:</b> Sábados, domingos e feriados<br>
+<b>🐟 Peixes:</b> Anchova, tainha, tilápia e tambaqui sem espinha<br>
+<b>🎄 Natal:</b> Encomende com antecedência. No Natal, a procura é maior.<br>
 <b>📸 Instagram:</b> @_brasa_dourada<br>
-<b>💳 Pagamento:</b> Pix, Cartão e Dinheiro
+<b>💳 Pagamento:</b> Pix, cartão e dinheiro
 </div>
-<a href="https://www.instagram.com/_brasa_dourada" style="display:block;background:#FBBF24;color:#7F1D1D;text-align:center;padding:14px;border-radius:14px;text-decoration:none;font-weight:bold;margin-top:12px">📸 VER NO INSTAGRAM @_brasa_dourada</a>
-<a href="https://maps.google.com/?q=Brasa+Dourada+Estrada+de+Ribamar+km14+Vila+Piçarreira" style="display:block;background:#fff;color:#7F1D1D;text-align:center;padding:14px;border-radius:14px;text-decoration:none;font-weight:bold;margin-top:10px;border:2px solid #B91C1C">📍 COMO CHEGAR - PRAÇA DA PIÇARREIRA</a>
+<a class="btn-sec btn-insta" href="https://www.instagram.com/_brasa_dourada">📸 Ver no Instagram — @_brasa_dourada</a>
+<a class="btn-sec btn-maps" href="https://maps.google.com/?q=Brasa+Dourada+Estrada+de+Ribamar+km14+Vila+Piçarreira">📍 Como chegar — Praça da Piçarreira</a>
 </section>
 
-<div style="text-align:center;padding:0 20px 20px;font-size:26px">🎄 🐟 🔥 🎅 🐟 🎄</div>
+<footer>
+Brasa Dourada — Peixe assado na brasa<br>
+Estrada de Ribamar, km 14 — Vila Piçarreira<br>
+Pedido direto pelo WhatsApp, sem taxa de aplicativo.
+</footer>
 
 <div class="barra">
-<div id="resumo">Nenhum item selecionado</div>
-<button onclick="pedir()">🎄 FINALIZAR PEDIDO DE NATAL NO WHATSAPP</button>
+<small id="resumo">Nenhum item selecionado</small>
+<button onclick="pedir()">🎄 Finalizar pedido de Natal no WhatsApp</button>
 </div>
 
 <script>
-// NEVE CAINDO
+// NEVE SUAVE
 let neveDiv = document.getElementById('neve');
-for(let i=0;i<25;i++){
+for(let i=0;i<28;i++){
   let s=document.createElement('i');
-  s.innerText = Math.random()>0.5 ? '❄' : '•';
+  s.innerText = '❄';
   s.style.left = Math.random()*100+'%';
-  s.style.animationDuration = (Math.random()*3+3)+'s';
+  s.style.animationDuration = (Math.random()*3+4)+'s';
   s.style.animationDelay = (Math.random()*3)+'s';
-  s.style.fontSize = (Math.random()*10+10)+'px';
+  s.style.fontSize = (Math.random()*8+10)+'px';
+  s.style.opacity = Math.random()*0.7+0.3;
   neveDiv.appendChild(s);
 }
 const pratos = [
-{nome:"Tambaqui SEM ESPINHA - Ceia", desc:"O carro-chefe da ceia - sem espinha, na brasa", selo:"⭐ MAIS PEDIDO NO NATAL", img:"https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=300"},
-{nome:"Tilápia Assada", desc:"Inteira, com farofa e vinagrete", selo:"🎄 NATAL", img:"https://images.unsplash.com/photo-1535140728325-a4d3707eee61?w=300"},
-{nome:"Anchova Assada", desc:"Corte selecionado, na brasa", selo:"", img:"https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?w=300"},
-{nome:"Tainha Assada", desc:"Tradicional, fresquinha", selo:"", img:"https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=300"},
-{nome:"Porção de Peixe + Acompanhamentos", desc:"Para compartilhar na ceia - farofa, vinagrete", selo:"🎅 FAMÍLIA", img:"https://images.unsplash.com/photo-1535140728325-a4d3707eee61?w=300"},
+{nome:"Tambaqui sem espinha — Ceia", desc:"O carro-chefe da casa. Sem espinha, assado na brasa.", selo:"MAIS PEDIDO NO NATAL", img:"https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400"},
+{nome:"Tilápia assada", desc:"Inteira, com farofa, vinagrete e limão.", selo:"NATAL", img:"https://images.unsplash.com/photo-1535140728325-a4d3707eee61?w=400"},
+{nome:"Anchova assada", desc:"Corte selecionado, assado na brasa.", selo:"", img:"https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?w=400"},
+{nome:"Tainha assada", desc:"Tradicional, fresquinha, na brasa.", selo:"", img:"https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400"},
+{nome:"Porção de peixe + acompanhamentos", desc:"Ideal para compartilhar na ceia. Farofa e vinagrete inclusos.", selo:"PARA A FAMÍLIA", img:"https://images.unsplash.com/photo-1535140728325-a4d3707eee61?w=400"},
 ];
 let carrinho = {};
 function render(){
   document.getElementById('lista').innerHTML = pratos.map((p,i)=>`
-  <div class="card" style="animation-delay:${i*0.1}s">
-    ${p.selo ? `<div class="selo-natal">${p.selo}</div>` : ''}
-    <img src="${p.img}">
-    <div><h3>${p.nome}</h3><p>${p.desc}</p><div class="preco">Consultar valor no WhatsApp</div></div>
-    <div class="qtd"><button onclick="mudar(${i},-1)">-</button><b>${carrinho[i]||0}</b><button onclick="mudar(${i},1)">+</button></div>
+  <div class="card" style="animation-delay:${i*0.08}s">
+    ${p.selo ? `<div class="selo">${p.selo}</div>` : ''}
+    <img src="${p.img}" alt="${p.nome}">
+    <div><h3>${p.nome}</h3><p>${p.desc}</p><div class="preco">Valor a confirmar no WhatsApp</div></div>
+    <div class="qtd"><button onclick="mudar(${i},-1)" aria-label="Remover">−</button><b>${carrinho[i]||0}</b><button onclick="mudar(${i},1)" aria-label="Adicionar">+</button></div>
   </div>`).join('');
   let qtd=0; for(let i in carrinho) qtd+=carrinho[i];
-  document.getElementById('resumo').innerText = qtd==0 ? "Nenhum item selecionado" : `${qtd} item(s) para sua ceia`;
+  document.getElementById('resumo').innerText = qtd==0 ? "Nenhum item selecionado" : `${qtd} item(ns) para a sua ceia • Finalize no WhatsApp`;
 }
 function mudar(i,d){ carrinho[i]=(carrinho[i]||0)+d; if(carrinho[i]<=0) delete carrinho[i]; render(); }
 function trocarTipo(){
@@ -171,10 +227,10 @@ function pedir(){
   if(nome===""){ document.getElementById('erro-nome').style.display='block'; temErro=true; }
   if(tipo==='entrega' && endereco===""){ document.getElementById('erro-endereco').style.display='block'; temErro=true; }
   if(temErro) return;
-  let msg=`Oi Brasa Dourada! 🎄 Quero pedir minha CEIA DE NATAL:%0A%0A`;
+  let msg=`Olá, Brasa Dourada! 🎄 Quero pedir a minha ceia de Natal:%0A%0A`;
   for(let i in carrinho){ msg+=`${carrinho[i]}x ${pratos[i].nome}%0A`; }
-  if(tipo==='retirada'){ msg+=`%0A✅ RETIRADA no local%0ANome: ${nome}%0A%0AQual o valor e tempo para buscar minha ceia?`; }
-  else{ msg+=`%0A🛵 ENTREGA%0ANome: ${nome}%0AEndereço: ${endereco}%0A%0AQual o valor e taxa de entrega da ceia?`; }
+  if(tipo==='retirada'){ msg+=`%0A✅ RETIRADA no local%0ANome: ${nome}%0A%0AQual é o valor e o tempo para buscar?`; }
+  else{ msg+=`%0A🛵 ENTREGA%0ANome: ${nome}%0AEndereço: ${endereco}%0A%0AQual é o valor e a taxa de entrega?`; }
   window.open(`https://wa.me/5511979716604?text=${msg}`, '_blank');
 }
 render(); trocarTipo();
