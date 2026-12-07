@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brasa Dourada - Peixe Assado na Brasa | Vila Piçarreira</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#fff8f0;color:#222;padding-bottom:130px}
+header{background:url('https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=1000') center/cover;height:400px;display:flex;align-items:flex-end}
+.header-box{background:rgba(0,0,0,.7);color:#fff;padding:20px;width:100%}
+.header-box h1{font-size:34px;color:#fbbf24}
+.badge{background:#fbbf24;color:#000;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:bold;display:inline-block;margin-top:8px}
+section{padding:20px}
+h2{margin-bottom:12px;color:#b45309}
+.card{background:#fff;border-radius:12px;padding:12px;margin-bottom:12px;box-shadow:0 2px 8px rgba(0,0,0,.1);display:flex;gap:12px;align-items:center}
+.card img{width:85px;height:85px;object-fit:cover;border-radius:10px}
+.card h3{font-size:16px}
+.card p{font-size:13px;color:#666}
+.preco{font-weight:bold;color:#15803d}
+.qtd{display:flex;gap:8px;align-items:center;margin-left:auto}
+.qtd button{width:34px;height:34px;border-radius:50%;border:1px solid #ddd;background:#f3f4f6;font-size:20px}
+.info{background:#fef3c7;padding:18px;border-radius:12px;line-height:1.6;font-size:14px}
+.barra{position:fixed;bottom:0;left:0;right:0;background:#111;color:#fff;padding:14px;text-align:center}
+.barra button{background:#25D366;color:#fff;border:0;padding:14px;border-radius:12px;font-weight:bold;font-size:17px;width:100%;margin-top:8px}
+input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #ddd;margin-top:10px}
+.destaque{background:#111;color:#fff;padding:18px;border-radius:12px;text-align:center;margin:20px}
+.destaque span{color:#fbbf24;font-size:20px;font-weight:bold}
+</style>
+</head>
+<body>
+
+<header><div class="header-box">
+<h1>🔥 BRASA DOURADA</h1>
+<p>Peixe assado na Brasa</p>
+<p>🐟 Cortes selecionados e Tambaqui já SEM ESPINHA</p>
+<span class="badge">⭐ SÁB, DOM E FERIADOS</span>
+</div></header>
+
+<div class="destaque">Nosso compromisso é entregar qualidade<br>do começo ao fim. <span>🔥</span><br><small>Peixe fresco, na brasa, na hora.</small></div>
+
+<section>
+<h2>🐟 Escolha seu peixe</h2>
+<p style="font-size:13px;color:#666;margin-bottom:12px">Toque em + para adicionar. Acompanha farofa, vinagrete e limão.</p>
+<div id="lista"></div>
+<input id="nome" placeholder="Seu nome: Ex: Maria">
+<input id="endereco" placeholder="Endereço: Rua, número, bairro">
+<select id="tipo"><option>Retirada no local</option><option>Entrega - consultar taxa</option></select>
+</section>
+
+<section>
+<h2>📍 Onde estamos</h2>
+<div class="info">
+<b>📍 Endereço:</b> Estrada de Ribamar, km 14 - Vila Piçarreira<br>
+<b>⏰ Atendimento:</b> Sábado, Domingo e Feriados<br>
+<b>🐟 Peixes:</b> Anchova, Tainha, Tilápia e Tambaqui sem espinha<br>
+<b>📸 Instagram:</b> @_brasa_dourada<br>
+<b>💳 Pagamento:</b> Pix, Cartão e Dinheiro
+</div>
+<a href="https://www.instagram.com/_brasa_dourada" style="display:block;background:#111;color:#fff;text-align:center;padding:14px;border-radius:12px;text-decoration:none;font-weight:bold;margin-top:12px">📸 VER NO INSTAGRAM @_brasa_dourada</a>
+<a href="https://maps.google.com/?q=Brasa+Dourada+Estrada+de+Ribamar+km14+Vila+Piçarreira" style="display:block;background:#2563eb;color:#fff;text-align:center;padding:14px;border-radius:12px;text-decoration:none;font-weight:bold;margin-top:10px">📍 COMO CHEGAR - PRAÇA DA PIÇARREIRA</a>
+</section>
+
+<div class="barra">
+<div id="resumo">Nenhum item selecionado</div>
+<button onclick="pedir()">🟢 PEDIR NO WHATSAPP</button>
+</div>
+
+<script>
+const pratos = [
+{nome:"Tambaqui SEM ESPINHA", desc:"O carro-chefe da casa - sem espinha, na brasa", preco:0, img:"https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=300"},
+{nome:"Tilápia Assada", desc:"Inteira, com farofa e vinagrete", preco:0, img:"https://images.unsplash.com/photo-1535140728325-a4d3707eee61?w=300"},
+{nome:"Anchova Assada", desc:"Corte selecionado, na brasa", preco:0, img:"https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?w=300"},
+{nome:"Tainha Assada", desc:"Tradicional, fresquinha", preco:0, img:"https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=300"},
+{nome:"Porção de Peixe + Acompanhamentos", desc:"Para compartilhar - farofa, vinagrete", preco:0, img:"https://images.unsplash.com/photo-1535140728325-a4d3707eee61?w=300"},
+];
+let carrinho = {};
+function render(){
+  document.getElementById('lista').innerHTML = pratos.map((p,i)=>`
+  <div class="card">
+    <img src="${p.img}">
+    <div><h3>${p.nome}</h3><p>${p.desc}</p><div class="preco">Consultar valor no WhatsApp</div></div>
+    <div class="qtd"><button onclick="mudar(${i},-1)">-</button><b>${carrinho[i]||0}</b><button onclick="mudar(${i},1)">+</button></div>
+  </div>`).join('');
+  let qtd=0; for(let i in carrinho) qtd+=carrinho[i];
+  document.getElementById('resumo').innerText = qtd==0 ? "Nenhum item selecionado" : `${qtd} item(s) selecionado(s) - Valor a confirmar`;
+}
+function mudar(i,d){ carrinho[i]=(carrinho[i]||0)+d; if(carrinho[i]<=0) delete carrinho[i]; render(); }
+function pedir(){
+  let nome=document.getElementById('nome').value || "Cliente";
+  let end=document.getElementById('endereco').value || "Retirada no local";
+  let tipo=document.getElementById('tipo').value;
+  let msg=`Oi Brasa Dourada! Quero pedir:%0A%0A`;
+  for(let i in carrinho){ msg+=`${carrinho[i]}x ${pratos[i].nome}%0A`; }
+  if(Object.keys(carrinho).length==0){ alert("Escolha pelo menos 1 peixe!"); return; }
+  msg+=`%0ANome: ${nome}%0A${tipo}: ${end}%0A%0AQual o valor e tempo?`;
+  // NÚMERO DO CLIENTE - TROCAR AQUI PELO WHATSAPP OFICIAL DA BRASA DOURADA
+  // Hoje está seu número 11979716604 para teste
+  window.open(`https://wa.me/5511979716604?text=${msg}`, '_blank');
+}
+render();
+</script>
+</body>
+</html>
