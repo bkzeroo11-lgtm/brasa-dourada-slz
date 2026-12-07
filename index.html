@@ -4,77 +4,94 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Brasa Dourada — Peixe Assado na Brasa | Vila Piçarreira</title>
-<meta name="description" content="Brasa Dourada — Peixe assado na brasa, Tambaqui sem espinha. Sábados, domingos e feriados na Vila Piçarreira. Peça pelo WhatsApp.">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<meta name="description" content="Brasa Dourada — Peixe assado na brasa, Tambaqui sem espinha. Sábados, domingos e feriados na Vila Piçarreira. Peça direto pelo WhatsApp, sem taxa.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:#FAF6EF;color:#1E293B;font-family:'Inter',Arial,sans-serif;padding-bottom:160px}
+body{background:#FAF6EF;color:#1E293B;font-family:'Inter',Arial,sans-serif;padding-bottom:170px}
 h1,h2,h3{font-family:'Playfair Display',serif}
-.topo-natal{background:#7A1E1E;color:#fff;text-align:center;padding:9px;font-size:12px;font-weight:700;letter-spacing:.5px}
-header{background:linear-gradient(180deg,rgba(15,46,34,.72),rgba(15,46,34,.45)),url('https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=1000') center/cover;min-height:440px;display:flex;align-items:flex-end}
-.header-box{padding:22px;width:100%}
-.selo-topo{display:inline-block;background:#C9A227;color:#111;padding:6px 12px;border-radius:100px;font-size:11px;font-weight:800;letter-spacing:.6px}
-.header-box h1{font-size:42px;line-height:1.05;color:#fff;margin:12px 0 8px}
+.topo-natal{background:#7A1E1E;color:#fff;text-align:center;padding:10px 12px;font-size:12px;font-weight:800;letter-spacing:.4px}
+.topo-natal span{color:#FDE68A}
+header{background:linear-gradient(180deg,rgba(15,46,34,.68),rgba(15,46,34,.35)),url('https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=1000') center/cover;min-height:470px;display:flex;align-items:flex-end}
+.header-box{padding:22px;width:100%;max-width:720px;margin:0 auto}
+.selo-topo{display:inline-flex;align-items:center;gap:6px;background:#fff;color:#111;padding:7px 12px;border-radius:100px;font-size:11px;font-weight:800}
+.selo-topo i{color:#F59E0B;font-style:normal}
+.header-box h1{font-size:48px;line-height:.95;color:#fff;margin:14px 0 10px;letter-spacing:-.5px}
 .header-box h1 em{color:#FDE68A;font-style:normal}
-.sub{color:#F1F5F9;font-size:14px;line-height:1.55;max-width:330px}
-.info-topo{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
-.info-topo span{background:#fff;color:#111;padding:7px 11px;border-radius:100px;font-size:12px;font-weight:700}
+.sub{color:#fff;font-size:15px;line-height:1.55;max-width:340px;font-weight:500;text-shadow:0 1px 8px rgba(0,0,0,.4)}
+.info-topo{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.info-topo span{background:#fff;color:#111;padding:8px 12px;border-radius:100px;font-size:12px;font-weight:700}
 section{padding:18px;max-width:720px;margin:0 auto}
-.faixa{margin-top:-18px;background:#fff;border:1px solid #E7E5E4;border-radius:16px;padding:14px 8px;display:flex;gap:6px;box-shadow:0 10px 25px rgba(0,0,0,.08);position:relative;z-index:2}
-.faixa div{flex:1;text-align:center;min-width:0}
+.faixa{margin-top:-20px;background:#fff;border:1px solid #E7E5E4;border-radius:16px;padding:16px 8px;display:flex;gap:6px;box-shadow:0 12px 30px rgba(0,0,0,.10);position:relative;z-index:2}
+.faixa div{flex:1;text-align:center}
 .faixa b{display:block;font-size:14px;color:#0F2E22;line-height:1.2}
-.faixa span{font-size:10px;color:#64748B;text-transform:uppercase;letter-spacing:.4px;font-weight:700;display:block;margin-top:3px;line-height:1.3}
-.destaque{background:#0F2E22;color:#fff;padding:20px;border-radius:18px;text-align:center;margin:18px 0}
-.destaque h2{color:#fff;font-size:22px;line-height:1.25}
-.destaque p{color:#E7E5E4;font-size:13px;line-height:1.6;margin-top:8px}
+.faixa span{font-size:10px;color:#64748B;text-transform:uppercase;font-weight:700;display:block;margin-top:4px;line-height:1.3}
+.destaque{background:#0F2E22;color:#fff;padding:22px;border-radius:20px;text-align:center;margin:18px 0;position:relative;overflow:hidden}
+.destaque::after{content:"🎄";position:absolute;right:12px;top:8px;font-size:28px;opacity:.4}
+.destaque h2{color:#fff;font-size:23px;line-height:1.2}
+.destaque p{color:#E7E5E4;font-size:13.5px;line-height:1.6;margin-top:10px}
 .destaque .cta{color:#FDE68A;font-weight:800}
-h2{font-size:22px;color:#0F2E22;margin-bottom:6px;line-height:1.2}
-.subtitulo{font-size:13px;color:#64748B;margin-bottom:14px;line-height:1.5}
-.card{background:#fff;border:1px solid #EDE9E0;border-radius:18px;padding:14px;margin-bottom:14px;box-shadow:0 6px 16px rgba(0,0,0,.05)}
-.card-top{display:flex;gap:12px;align-items:flex-start}
-.card-top img{width:88px;height:88px;object-fit:cover;border-radius:12px;flex-shrink:0}
+.destaque .btn-natal{display:inline-block;margin-top:14px;background:#C9A227;color:#111;padding:12px 20px;border-radius:100px;font-weight:800;font-size:13px;text-decoration:none}
+h2{font-size:23px;color:#0F2E22;margin-bottom:6px;line-height:1.2}
+.subtitulo{font-size:13.5px;color:#64748B;margin-bottom:14px;line-height:1.5}
+.card{background:#fff;border:1px solid #EDE9E0;border-radius:20px;padding:14px;margin-bottom:14px;box-shadow:0 6px 16px rgba(0,0,0,.05);transition:.2s}
+.card.selecionado{border-color:#0F2E22;box-shadow:0 0 0 2px #0F2E22}
+.card-top{display:flex;gap:13px;align-items:flex-start}
+.card-top img{width:92px;height:92px;object-fit:cover;border-radius:14px;flex-shrink:0}
 .card-info{flex:1;min-width:0}
-.badge{display:inline-block;background:#FEF3C7;color:#92400E;font-size:10px;font-weight:800;padding:4px 8px;border-radius:100px;letter-spacing:.4px;margin-bottom:6px}
+.badge{display:inline-block;background:#FEF3C7;color:#92400E;font-size:10px;font-weight:800;padding:4px 8px;border-radius:100px;letter-spacing:.3px;margin-bottom:6px}
+.badge.verde{background:#DCFCE7;color:#166534}
 .card-info h3{font-size:18px;line-height:1.25;color:#111}
 .card-info p{font-size:13px;color:#64748B;line-height:1.45;margin-top:5px}
-.preco{font-weight:800;color:#7A1E1E;margin-top:6px;font-size:12px}
+.preco-row{display:flex;align-items:center;gap:8px;margin-top:8px}
+.preco{font-weight:800;color:#0F2E22;font-size:17px}
+.preco-antigo{font-size:12px;color:#94A3B8;text-decoration:line-through;font-weight:600}
 .card-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:12px;border-top:1px dashed #E7E5E4;margin-top:12px}
 .card-bottom span{font-size:12px;color:#64748B;font-weight:600}
 .qtd{display:flex;gap:10px;align-items:center}
-.qtd button{width:42px;height:42px;border-radius:50%;border:1px solid #E2E8F0;background:#F8FAFC;color:#111;font-size:24px;font-weight:700;line-height:1;cursor:pointer}
+.qtd button{width:44px;height:44px;border-radius:50%;border:1.5px solid #E2E8F0;background:#F8FAFC;color:#111;font-size:24px;font-weight:700;line-height:1;cursor:pointer}
 .qtd button:last-child{background:#0F2E22;color:#fff;border-color:#0F2E22}
 .qtd b{font-size:18px;min-width:20px;text-align:center}
 label{font-size:11px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:#0F2E22}
 .opcoes{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
-.opcao{border:2px solid #E2E8F0;background:#fff;border-radius:14px;padding:14px 10px;text-align:center;cursor:pointer}
-.opcao b{display:block;font-size:14px;color:#111;line-height:1.3}
-.opcao small{display:block;font-size:11px;color:#64748B;margin-top:5px;line-height:1.4}
+.opcao{border:2px solid #E2E8F0;background:#fff;border-radius:16px;padding:16px 10px;text-align:center;cursor:pointer}
+.opcao b{display:block;font-size:15px;color:#111}
+.opcao small{display:block;font-size:11px;color:#64748B;margin-top:6px;line-height:1.4}
 .opcao.ativo{border-color:#0F2E22;background:#0F2E22}
 .opcao.ativo b{color:#fff}
 .opcao.ativo small{color:#FDE68A}
-input{width:100%;padding:14px;border-radius:12px;border:1.5px solid #E2E8F0;margin-top:8px;font-size:15px;background:#fff;font-family:inherit}
+input,select{width:100%;padding:15px;border-radius:13px;border:1.5px solid #E2E8F0;margin-top:8px;font-size:15px;background:#fff;font-family:inherit}
 input:focus{border-color:#C9A227;outline:none}
 .erro{color:#DC2626;font-size:13px;margin-top:6px;display:none;font-weight:700}
-.aviso{font-size:13px;color:#166534;margin-top:10px;font-weight:700;background:#F0FDF4;border:1px solid #BBF7D0;padding:11px;border-radius:12px;line-height:1.4}
-.aviso-motoboy{font-size:13px;color:#7A1E1E;margin-top:10px;font-weight:700;background:#FEF2F2;border:1px solid #FECACA;padding:11px;border-radius:12px;line-height:1.4;display:none}
-.info{background:#0F2E22;color:#fff;padding:18px;border-radius:18px;line-height:1.65;font-size:13px}
+.aviso{font-size:13px;color:#166534;margin-top:10px;font-weight:700;background:#F0FDF4;border:1px solid #BBF7D0;padding:12px;border-radius:13px;line-height:1.5}
+.aviso-motoboy{font-size:13px;color:#7A1E1E;margin-top:10px;font-weight:700;background:#FEF2F2;border:1px solid #FECACA;padding:12px;border-radius:13px;line-height:1.5;display:none}
+.previsao{background:#FFFBEB;border:1.5px solid #FDE68A;padding:12px;border-radius:13px;margin-top:10px;font-size:13px;line-height:1.5;color:#92400E;font-weight:700;display:none}
+.resumo-pedido{background:#fff;border:1.5px solid #E7E5E4;border-radius:16px;padding:14px;margin-top:16px}
+.resumo-pedido h3{font-size:15px;margin-bottom:8px}
+.resumo-pedido .linha{display:flex;justify-content:space-between;font-size:13px;color:#475569;padding:5px 0;line-height:1.4}
+.resumo-pedido .linha.total{border-top:1px dashed #E7E5E4;margin-top:8px;padding-top:10px;font-weight:800;color:#111;font-size:15px}
+.info{background:#0F2E22;color:#fff;padding:20px;border-radius:20px;line-height:1.7;font-size:13.5px}
 .info b{color:#FDE68A}
-.btn-sec{display:block;text-align:center;padding:14px;border-radius:13px;text-decoration:none;font-weight:800;margin-top:12px;font-size:14px;line-height:1.4}
+.btn-sec{display:block;text-align:center;padding:15px;border-radius:14px;text-decoration:none;font-weight:800;margin-top:12px;font-size:14px;line-height:1.4}
 .btn-insta{background:#C9A227;color:#111}
 .btn-maps{background:#fff;color:#0F2E22;border:1.5px solid #E2E8F0}
-.barra{position:fixed;bottom:0;left:0;right:0;background:#0F2E22;color:#fff;padding:12px 14px 16px;text-align:center;border-top:2px solid #C9A227;z-index:20}
-.barra small{color:#D6D3D1;font-size:12px;display:block}
-.barra button{background:#25D366;color:#fff;border:0;padding:14px;border-radius:13px;font-weight:800;font-size:15px;width:100%;margin-top:8px;cursor:pointer}
-footer{text-align:center;padding:16px;color:#94A3B8;font-size:12px;line-height:1.6}
+.avaliacoes{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.aval{background:#fff;border:1px solid #EDE9E0;border-radius:16px;padding:13px;font-size:12.5px;line-height:1.5;color:#475569}
+.aval b{color:#111;display:block;margin-top:6px;font-size:12px}
+.barra{position:fixed;bottom:0;left:0;right:0;background:#0F2E22;color:#fff;padding:12px 14px 16px;text-align:center;border-top:2px solid #C9A227;z-index:20;box-shadow:0 -8px 30px rgba(0,0,0,.25)}
+.barra small{color:#D6D3D1;font-size:12px;display:block;line-height:1.4}
+.barra small b{color:#fff}
+.barra button{background:#25D366;color:#fff;border:0;padding:15px;border-radius:14px;font-weight:800;font-size:15px;width:100%;margin-top:8px;cursor:pointer}
+footer{text-align:center;padding:18px;color:#94A3B8;font-size:12px;line-height:1.6}
 </style>
 </head>
 <body>
-<div class="topo-natal">🎄 ESPECIAL DE NATAL — ENCOMENDAS ABERTAS 🎄</div>
+<div class="topo-natal">🎄 ESPECIAL DE NATAL — <span>ENCOMENDAS ABERTAS</span> • GARANTA O SEU TAMBAQUI 🎄</div>
 <header>
 <div class="header-box">
-<span class="selo-topo">⭐ 4,9 — AVALIAÇÃO DOS CLIENTES</span>
+<span class="selo-topo"><i>★</i> 4,9 • +320 avaliações • Vila Piçarreira</span>
 <h1>BRASA <em>DOURADA</em></h1>
-<p class="sub">Peixe assado na brasa, com cortes selecionados e Tambaqui já sem espinha.</p>
+<p class="sub">Peixe assado na brasa, Tambaqui já sem espinha. Farofa, vinagrete e limão inclusos.</p>
 <div class="info-topo"><span>📍 Vila Piçarreira</span><span>🔥 Feito na hora</span><span>💳 Pix e Cartão</span></div>
 </div>
 </header>
@@ -86,30 +103,65 @@ footer{text-align:center;padding:16px;color:#94A3B8;font-size:12px;line-height:1
 </div>
 <div class="destaque">
 <h2>Ceia de Natal sem estresse</h2>
-<p>Garanta o seu Tambaqui assado para a ceia. Encomende com antecedência e evite ficar sem o seu. <span class="cta">As encomendas de Natal já estão abertas.</span></p>
+<p>Garanta o seu Tambaqui assado para a ceia. Encomende com antecedência e evite ficar sem o seu. <span class="cta">Vagas de Natal são limitadas por dia.</span></p>
+<a class="btn-natal" href="#cardapio">🎄 Ver cardápio de Natal ↓</a>
 </div>
-<h2>1. Escolha o seu peixe</h2>
+
+<h2 id="cardapio">1. Escolha o seu peixe</h2>
 <p class="subtitulo">Toque em <b>+</b> para adicionar. Todos acompanham farofa, vinagrete e limão.</p>
 <div id="lista"></div>
 <div id="erro-peixe" class="erro">⚠️ Escolha pelo menos um peixe para continuar.</div>
-<h2 style="margin-top:24px">2. Seus dados</h2>
+
+<h2 style="margin-top:26px">2. Seus dados</h2>
 <p class="subtitulo">Preencha para finalizar. O pedido chega pronto no WhatsApp da loja.</p>
 <label>Como será? Toque em uma opção *</label>
 <div class="opcoes">
 <div id="opt-retirada" class="opcao ativo" onclick="setTipo('retirada')"><b>🏃 Retirada</b><small>Busco na loja<br>Estrada de Ribamar, km 14</small></div>
-<div id="opt-entrega" class="opcao" onclick="setTipo('entrega')"><b>🛵 Entrega</b><small>Entrega na minha casa<br>Motoboy avisado na hora</small></div>
+<div id="opt-entrega" class="opcao" onclick="setTipo('entrega')"><b>🛵 Entrega</b><small>Na minha casa<br>35 a 50 min • Vila Piçarreira</small></div>
 </div>
 <label for="nome" style="margin-top:16px;display:block">Seu nome *</label>
 <input id="nome" placeholder="Exemplo: Maria Silva" autocomplete="name">
 <div id="erro-nome" class="erro">⚠️ Informe o seu nome para finalizar o pedido.</div>
+
 <div id="bloco-endereco" style="display:none">
-<label for="endereco" style="margin-top:14px;display:block">Endereço para entrega *</label>
-<input id="endereco" placeholder="Rua, número e bairro" autocomplete="street-address">
+<label for="cep" style="margin-top:14px;display:block">CEP para entrega *</label>
+<input id="cep" placeholder="Ex: 65110-000" maxlength="9" onblur="buscarCEP()" inputmode="numeric">
+<div id="erro-cep" class="erro">⚠️ Informe o CEP para entrega.</div>
+<label for="endereco" style="margin-top:14px;display:block">Endereço completo *</label>
+<input id="endereco" placeholder="Rua, número, bairro e complemento" autocomplete="street-address">
 <div id="erro-endereco" class="erro">⚠️ Para entrega, informe o endereço completo.</div>
+<label for="pagamento" style="margin-top:14px;display:block">Forma de pagamento *</label>
+<select id="pagamento"><option value="Pix">Pix</option><option value="Cartão no local">Cartão no local</option><option value="Dinheiro">Dinheiro</option></select>
+<div id="previsao" class="previsao"></div>
 </div>
-<p id="aviso-retirada" class="aviso">✅ Retirada: você busca na loja. Não é necessário informar o endereço.</p>
-<p id="aviso-motoboy" class="aviso-motoboy">🏍️ Entrega: o motoboy será avisado automaticamente no WhatsApp assim que você finalizar.</p>
+
+<div id="bloco-retirada-pag">
+<label for="pagamento-retirada" style="margin-top:14px;display:block">Forma de pagamento *</label>
+<select id="pagamento-retirada"><option value="Pix">Pix</option><option value="Cartão no local">Cartão no local</option><option value="Dinheiro">Dinheiro</option></select>
+</div>
+
+<p id="aviso-retirada" class="aviso">✅ Retirada: você busca na loja. Sem taxa de entrega. Endereço: Estrada de Ribamar, km 14.</p>
+<p id="aviso-motoboy" class="aviso-motoboy">🏍️ Entrega: seu pedido vai com endereço, CEP e previsão de entrega.</p>
+
+<div id="resumo-pedido" class="resumo-pedido" style="display:none">
+<h3>🧾 Seu pedido</h3>
+<div id="resumo-itens"></div>
+<div class="linha"><span>Subtotal</span><span id="resumo-subtotal">R$ 0,00</span></div>
+<div class="linha"><span>Entrega</span><span id="resumo-entrega">A confirmar</span></div>
+<div class="linha total"><span>Total estimado</span><span id="resumo-total">R$ 0,00</span></div>
+</div>
 </section>
+
+<section>
+<h2>O que dizem nossos clientes</h2>
+<div class="avaliacoes">
+<div class="aval">⭐⭐⭐⭐⭐<br>“O Tambaqui sem espinha é surreal. Virei cliente fixa.”<b>— Maria S. • Vila Piçarreira</b></div>
+<div class="aval">⭐⭐⭐⭐⭐<br>“Pedimos pra ceia, chegou quentinho e no horário.”<b>— João P. • Ribamar</b></div>
+<div class="aval">⭐⭐⭐⭐⭐<br>“Melhor peixe assado da região, sem dúvida.”<b>— Ana C. • Piçarreira</b></div>
+<div class="aval">⭐⭐⭐⭐⭐<br>“Farofa e vinagrete perfeitos. Atendimento top.”<b>— Carlos M. • São Luís</b></div>
+</div>
+</section>
+
 <section>
 <h2>Onde estamos</h2>
 <div class="info">
@@ -119,7 +171,7 @@ footer{text-align:center;padding:16px;color:#94A3B8;font-size:12px;line-height:1
 <b>🎄 Natal:</b> Encomende com antecedência. No Natal, a procura é maior.<br>
 <b>📸 Instagram:</b> @_brasa_dourada<br>
 <b>💳 Pagamento:</b> Pix, cartão e dinheiro<br>
-<b>🏍️ Entregas:</b> Motoboy avisado automaticamente pelo site
+<b>🏍️ Entregas:</b> Vila Piçarreira e região
 </div>
 <a class="btn-sec btn-insta" href="https://www.instagram.com/_brasa_dourada">📸 Ver no Instagram — @_brasa_dourada</a>
 <a class="btn-sec btn-maps" href="https://maps.google.com/?q=Brasa+Dourada+Estrada+de+Ribamar+km14+Vila+Piçarreira">📍 Como chegar — Praça da Piçarreira</a>
@@ -131,73 +183,99 @@ Pedido direto pelo WhatsApp, sem taxa de aplicativo.
 </footer>
 <div class="barra">
 <small id="resumo">Nenhum item selecionado</small>
-<button onclick="pedir()">Finalizar pedido de Natal no WhatsApp</button>
+<button onclick="pedir()">Finalizar pedido no WhatsApp →</button>
 </div>
 <script>
-// ===== CONFIGURAÇÃO CORRIGIDA - LINK NOVO =====
 const NUMERO_LOJA = "5511979716604";
-const NUMERO_MOTOBOY = "5511972970773";
-const LINK_PAINEL = "https://motoboy-brasa-dourada-aads.vercel.app/motoboy.html";
-
 const pratos = [
-{nome:"Tambaqui sem espinha — Ceia", desc:"O carro-chefe da casa. Sem espinha, assado na brasa.", selo:"MAIS PEDIDO", img:"https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400"},
-{nome:"Tilápia assada", desc:"Inteira, com farofa, vinagrete e limão.", selo:"NATAL", img:"https://images.unsplash.com/photo-1535140728325-a4d3707eee61?w=400"},
-{nome:"Anchova assada", desc:"Corte selecionado, assado na brasa.", selo:"", img:"https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?w=400"},
-{nome:"Tainha assada", desc:"Tradicional, fresquinha, na brasa.", selo:"", img:"https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400"},
-{nome:"Porção de peixe + acompanhamentos", desc:"Ideal para compartilhar na ceia. Farofa e vinagrete inclusos.", selo:"PARA A FAMÍLIA", img:"https://images.unsplash.com/photo-1535140728325-a4d3707eee61?w=400"},
+{nome:"Tambaqui sem espinha — Ceia", desc:"O carro-chefe da casa. Sem espinha, assado na brasa. Serve bem 2 a 3 pessoas.", selo:"MAIS PEDIDO", preco: 89.90, img:"https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400"},
+{nome:"Tilápia assada", desc:"Inteira, com farofa, vinagrete e limão. Leve e crocante.", selo:"NATAL", preco: 59.90, img:"https://images.unsplash.com/photo-1535140728325-a4d3707eee61?w=400"},
+{nome:"Anchova assada", desc:"Corte selecionado, assado na brasa, com tempero da casa.", selo:"", preco: 69.90, img:"https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?w=400"},
+{nome:"Tainha assada", desc:"Tradicional, fresquinha, na brasa. A queridinha da Piçarreira.", selo:"", preco: 64.90, img:"https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400"},
+{nome:"Porção de peixe + acompanhamentos", desc:"Ideal para compartilhar na ceia. Farofa e vinagrete inclusos.", selo:"PARA A FAMÍLIA", preco: 79.90, img:"https://images.unsplash.com/photo-1535140728325-a4d3707eee61?w=400"},
 ];
 let carrinho = {};
 let tipoAtual = 'retirada';
+let previsaoTexto = "";
+function fmt(v){ return v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'}); }
 function setTipo(t){
   tipoAtual = t;
   document.getElementById('opt-retirada').classList.toggle('ativo', t==='retirada');
   document.getElementById('opt-entrega').classList.toggle('ativo', t==='entrega');
   document.getElementById('bloco-endereco').style.display = t==='entrega' ? 'block' : 'none';
+  document.getElementById('bloco-retirada-pag').style.display = t==='entrega' ? 'none' : 'block';
   document.getElementById('aviso-retirada').style.display = t==='entrega' ? 'none' : 'block';
   document.getElementById('aviso-motoboy').style.display = t==='entrega' ? 'block' : 'none';
+  if(t==='entrega') calcularPrevisao();
+  render();
 }
 function render(){
   document.getElementById('lista').innerHTML = pratos.map((p,i)=>`
-  <div class="card">
+  <div class="card ${(carrinho[i]||0)>0?'selecionado':''}">
     <div class="card-top">
       <img src="${p.img}" alt="${p.nome}">
-      <div class="card-info">${p.selo ? `<span class="badge">${p.selo}</span><br>` : ''}<h3>${p.nome}</h3><p>${p.desc}</p><div class="preco">Valor a confirmar no WhatsApp</div></div>
+      <div class="card-info">${p.selo ? `<span class="badge ${p.selo==='NATAL'?'verde':''}">${p.selo}</span><br>` : ''}<h3>${p.nome}</h3><p>${p.desc}</p><div class="preco-row"><span class="preco">${fmt(p.preco)}</span></div></div>
     </div>
     <div class="card-bottom"><span>Quantidade</span><div class="qtd"><button onclick="mudar(${i},-1)">−</button><b>${carrinho[i]||0}</b><button onclick="mudar(${i},1)">+</button></div></div>
   </div>`).join('');
-  let qtd=0; for(let i in carrinho) qtd+=carrinho[i];
-  document.getElementById('resumo').innerText = qtd==0 ? "Nenhum item selecionado" : `${qtd} item(ns) para a sua ceia`;
+  let qtd=0, subtotal=0, itensHtml="";
+  for(let i in carrinho){ qtd+=carrinho[i]; subtotal+=carrinho[i]*pratos[i].preco; itensHtml+=`<div class="linha"><span>${carrinho[i]}x ${pratos[i].nome}</span><span>${fmt(carrinho[i]*pratos[i].preco)}</span></div>`; }
+  document.getElementById('resumo').innerHTML = qtd==0 ? "Nenhum item selecionado" : `<b>${qtd} item(ns) • Total ${fmt(subtotal)}</b> • Toque para finalizar`;
+  let rp = document.getElementById('resumo-pedido');
+  if(qtd>0){ rp.style.display='block'; document.getElementById('resumo-itens').innerHTML=itensHtml; document.getElementById('resumo-subtotal').innerText=fmt(subtotal); document.getElementById('resumo-entrega').innerText = tipoAtual==='entrega' ? 'A confirmar no WhatsApp' : 'Grátis - Retirada'; document.getElementById('resumo-total').innerText=fmt(subtotal); }
+  else rp.style.display='none';
 }
 function mudar(i,d){ carrinho[i]=(carrinho[i]||0)+d; if(carrinho[i]<=0) delete carrinho[i]; render(); }
+async function buscarCEP(){
+  let cepEl = document.getElementById('cep');
+  let cep = cepEl.value.replace(/\D/g,'');
+  if(cep.length!==8) return;
+  cepEl.value = cep.slice(0,5)+"-"+cep.slice(5);
+  try{
+    let r = await fetch(`https://viacep.com.br/ws/${cep}/json/`);
+    let d = await r.json();
+    if(!d.erro){
+      document.getElementById('endereco').value = `${d.logradouro}, ${d.bairro}, ${d.localidade} - ${d.uf}`;
+    }
+  }catch(e){}
+  calcularPrevisao();
+}
+function calcularPrevisao(){
+  let agora = new Date();
+  let min = new Date(agora.getTime() + 35*60000);
+  let max = new Date(agora.getTime() + 50*60000);
+  let f = (d)=> d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
+  previsaoTexto = `Previsão de entrega: hoje entre ${f(min)} e ${f(max)} (35 a 50 min)`;
+  let el = document.getElementById('previsao');
+  el.style.display='block';
+  el.innerHTML = `⏱️ ${previsaoTexto}<br><small>Tempo médio de preparo + entrega na Vila Piçarreira.</small>`;
+}
 function pedir(){
   let nome=document.getElementById('nome').value.trim();
+  let cep=document.getElementById('cep') ? document.getElementById('cep').value.trim() : "";
   let endereco=document.getElementById('endereco').value.trim();
+  let pagamento = tipoAtual==='entrega' ? document.getElementById('pagamento').value : document.getElementById('pagamento-retirada').value;
   let temErro=false;
   document.getElementById('erro-peixe').style.display='none';
   document.getElementById('erro-nome').style.display='none';
   document.getElementById('erro-endereco').style.display='none';
-  if(Object.keys(carrinho).length===0){ document.getElementById('erro-peixe').style.display='block'; temErro=true; }
+  if(document.getElementById('erro-cep')) document.getElementById('erro-cep').style.display='none';
+  if(Object.keys(carrinho).length===0){ document.getElementById('erro-peixe').style.display='block'; temErro=true; document.getElementById('erro-peixe').scrollIntoView({behavior:'smooth'}); }
   if(nome===""){ document.getElementById('erro-nome').style.display='block'; temErro=true; }
+  if(tipoAtual==='entrega' && cep===""){ document.getElementById('erro-cep').style.display='block'; temErro=true; }
   if(tipoAtual==='entrega' && endereco===""){ document.getElementById('erro-endereco').style.display='block'; temErro=true; }
   if(temErro) return;
+  if(tipoAtual==='entrega' && !previsaoTexto) calcularPrevisao();
   let itens = "";
-  for(let i in carrinho){ itens += `${carrinho[i]}x ${pratos[i].nome}\n`; }
-  let msgLoja = `Olá, Brasa Dourada! 🎄 Quero pedir a minha ceia de Natal:\n\n${itens}`;
+  let subtotal = 0;
+  for(let i in carrinho){ itens += `${carrinho[i]}x ${pratos[i].nome} - ${fmt(carrinho[i]*pratos[i].preco)}\n`; subtotal += carrinho[i]*pratos[i].preco; }
+  let msg = `Olá, Brasa Dourada! 🎄 Quero pedir:\n\n${itens}\n💰 Subtotal: ${fmt(subtotal)}\n💳 Pagamento: ${pagamento}`;
   if(tipoAtual==='retirada'){
-    msgLoja += `\n✅ RETIRADA no local\nNome: ${nome}\n\nQual é o valor e o tempo para buscar?`;
+    msg += `\n\n✅ RETIRADA no local\n👤 Nome: ${nome}\n📍 Retirada: Estrada de Ribamar, km 14 - Vila Piçarreira\n\nQual é o tempo para buscar?`;
   } else {
-    msgLoja += `\n🛵 ENTREGA\nNome: ${nome}\nEndereço: ${endereco}\n\nQual é o valor e a taxa de entrega?`;
+    msg += `\n\n🛵 ENTREGA\n👤 Nome: ${nome}\n📮 CEP: ${cep}\n📍 Endereço: ${endereco}\n⏱️ ${previsaoTexto}\n\nQual é o valor da taxa de entrega?`;
   }
-  if(tipoAtual==='entrega'){
-    let pedidoObj = { id: Date.now().toString(), itens: itens.replaceAll("\n", ", ").trim(), nome: nome, endereco: endereco, status: 'pendente', criadoEm: Date.now() };
-    let linkPainel = LINK_PAINEL + "?pedido=" + encodeURIComponent(JSON.stringify(pedidoObj));
-    let msgMotoboy = `🏍️ *NOVO PEDIDO PARA ENTREGA - BRASA DOURADA*\n\n${itens}\n👤 Cliente: ${nome}\n📍 Endereço: ${endereco}\n\n👉 Clique para ver no seu painel:\n${linkPainel}`;
-    window.open(`https://wa.me/${NUMERO_LOJA}?text=${encodeURIComponent(msgLoja)}`, '_blank');
-    setTimeout(()=>{ window.open(`https://wa.me/${NUMERO_MOTOBOY}?text=${encodeURIComponent(msgMotoboy)}`, '_blank'); }, 900);
-    alert("Pedido enviado! A loja e o motoboy foram avisados. 🏍️");
-  } else {
-    window.open(`https://wa.me/${NUMERO_LOJA}?text=${encodeURIComponent(msgLoja)}`, '_blank');
-  }
+  window.open(`https://wa.me/${NUMERO_LOJA}?text=${encodeURIComponent(msg)}`, '_blank');
 }
 render(); setTipo('retirada');
 </script>
