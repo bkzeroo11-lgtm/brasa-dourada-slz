@@ -3,38 +3,55 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Brasa Dourada - Peixe Assado na Brasa | Vila Piçarreira</title>
+<title>Brasa Dourada - Peixe Assado na Brasa</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#fff8f0;color:#222;padding-bottom:130px}
-header{background:url('https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=1000') center/cover;height:400px;display:flex;align-items:flex-end}
-.header-box{background:rgba(0,0,0,.7);color:#fff;padding:20px;width:100%}
-.header-box h1{font-size:34px;color:#fbbf24}
-.badge{background:#fbbf24;color:#000;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:bold;display:inline-block;margin-top:8px}
+body{background:#FFF8F0;color:#222;padding-bottom:130px;overflow-x:hidden}
+
+/* ANIMAÇÕES */
+@keyframes subir{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pulsar{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}70%{box-shadow:0 0 0 14px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+@keyframes fogo{0%,100%{transform:scale(1) rotate(-2deg)}50%{transform:scale(1.15) rotate(2deg)}}
+@keyframes brilho{0%{background-position:-200px}100%{background-position:200px}}
+@keyframes pop{0%{transform:scale(1)}50%{transform:scale(1.4)}100%{transform:scale(1)}}
+
+header{background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=1000') center/cover;height:430px;display:flex;align-items:flex-end}
+.header-box{padding:22px;width:100%}
+.header-box h1{font-size:38px;color:#FBBF24;letter-spacing:1px;text-shadow:0 2px 10px rgba(0,0,0,.8);animation:subir .6s ease}
+.header-box p{color:#fff;margin-top:6px}
+.fogo{font-size:38px;display:inline-block;animation:fogo 1.2s infinite}
+.badge{background:linear-gradient(90deg,#FBBF24,#EA580C);color:#000;padding:7px 14px;border-radius:20px;font-size:12px;font-weight:bold;display:inline-block;margin-top:10px}
+
 section{padding:20px}
-h2{margin-bottom:12px;color:#b45309}
-.card{background:#fff;border-radius:12px;padding:12px;margin-bottom:12px;box-shadow:0 2px 8px rgba(0,0,0,.1);display:flex;gap:12px;align-items:center}
-.card img{width:85px;height:85px;object-fit:cover;border-radius:10px}
-.card h3{font-size:16px}
+h2{margin-bottom:12px;color:#7C2D12;font-size:22px}
+.card{background:#fff;border-radius:16px;padding:12px;margin-bottom:14px;box-shadow:0 4px 14px rgba(0,0,0,.08);display:flex;gap:12px;align-items:center;animation:subir .5s ease both;border-left:5px solid #FBBF24;transition:.2s}
+.card:active{transform:scale(.98)}
+.card img{width:88px;height:88px;object-fit:cover;border-radius:12px;transition:.3s}
+.card:hover img{transform:scale(1.08)}
+.card h3{font-size:16px;color:#111}
 .card p{font-size:13px;color:#666}
-.preco{font-weight:bold;color:#15803d}
+.preco{font-weight:bold;color:#EA580C}
 .qtd{display:flex;gap:8px;align-items:center;margin-left:auto}
-.qtd button{width:34px;height:34px;border-radius:50%;border:1px solid #ddd;background:#f3f4f6;font-size:20px}
-.info{background:#fef3c7;padding:18px;border-radius:12px;line-height:1.6;font-size:14px}
-.barra{position:fixed;bottom:0;left:0;right:0;background:#111;color:#fff;padding:14px;text-align:center}
-.barra button{background:#25D366;color:#fff;border:0;padding:14px;border-radius:12px;font-weight:bold;font-size:17px;width:100%;margin-top:8px}
-input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #ddd;margin-top:10px;font-size:15px}
-.erro{color:#dc2626;font-size:13px;margin-top:6px;display:none;font-weight:bold}
-.destaque{background:#111;color:#fff;padding:18px;border-radius:12px;text-align:center;margin:20px}
-.destaque span{color:#fbbf24;font-size:20px;font-weight:bold}
-label{font-size:13px;font-weight:bold;color:#444}
-.campo-obrigatorio{border:2px solid #dc2626 !important;background:#fef2f2}
+.qtd button{width:36px;height:36px;border-radius:50%;border:none;background:#111;color:#FBBF24;font-size:22px}
+.qtd b{font-size:17px;animation:pop .2s ease}
+.qtd button:active{transform:scale(.9);background:#EA580C;color:#fff}
+
+.info{background:#111;color:#fff;padding:18px;border-radius:16px;line-height:1.7;font-size:14px}
+.info b{color:#FBBF24}
+.barra{position:fixed;bottom:0;left:0;right:0;background:#111;color:#fff;padding:14px;text-align:center;border-top:3px solid #FBBF24}
+.barra button{background:#25D366;color:#fff;border:0;padding:15px;border-radius:14px;font-weight:bold;font-size:17px;width:100%;margin-top:8px;animation:pulsar 2s infinite}
+input,select{width:100%;padding:13px;border-radius:12px;border:1.5px solid #E5E7EB;margin-top:10px;font-size:15px;background:#fff}
+input:focus{border-color:#FBBF24;outline:none}
+.erro{color:#DC2626;font-size:13px;margin-top:6px;display:none;font-weight:bold}
+.destaque{background:linear-gradient(135deg,#111,#7C2D12);color:#fff;padding:20px;border-radius:16px;text-align:center;margin:20px;position:relative;overflow:hidden}
+.destaque::after{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(90deg,transparent,rgba(251,191,36,.25),transparent);background-size:200px 100%;animation:brilho 2.5s infinite}
+.destaque span{color:#FBBF24;font-size:20px;font-weight:bold}
 </style>
 </head>
 <body>
 
 <header><div class="header-box">
-<h1>🔥 BRASA DOURADA</h1>
+<h1><span class="fogo">🔥</span> BRASA DOURADA</h1>
 <p>Peixe assado na Brasa</p>
 <p>🐟 Cortes selecionados e Tambaqui já SEM ESPINHA</p>
 <span class="badge">⭐ SÁB, DOM E FERIADOS</span>
@@ -49,25 +66,20 @@ label{font-size:13px;font-weight:bold;color:#444}
 <div id="erro-peixe" class="erro">⚠️ Escolha pelo menos 1 peixe para continuar.</div>
 
 <h2 style="margin-top:20px">📝 2. Seus dados</h2>
-
-<label>Como vai ser? *</label>
+<label style="font-size:13px;font-weight:bold">Como vai ser? *</label>
 <select id="tipo" onchange="trocarTipo()">
 <option value="retirada">🏃 RETIRADA no local - Estrada de Ribamar km 14</option>
 <option value="entrega">🛵 ENTREGA - Vou informar meu endereço</option>
 </select>
-
-<label style="margin-top:12px;display:block">Seu nome *</label>
+<label style="margin-top:12px;display:block;font-size:13px;font-weight:bold">Seu nome *</label>
 <input id="nome" placeholder="Ex: Maria">
 <div id="erro-nome" class="erro">⚠️ Coloque seu nome para finalizar.</div>
-
 <div id="bloco-endereco" style="display:none">
-<label style="margin-top:12px;display:block">Endereço para entrega *</label>
-<input id="endereco" placeholder="Rua, número, bairro - Ex: Rua das Flores, 123, Piçarreira">
+<label style="margin-top:12px;display:block;font-size:13px;font-weight:bold">Endereço para entrega *</label>
+<input id="endereco" placeholder="Rua, número, bairro">
 <div id="erro-endereco" class="erro">⚠️ Para entrega, coloque seu endereço completo.</div>
 </div>
-
 <p id="aviso-retirada" style="font-size:13px;color:#15803d;margin-top:10px;font-weight:bold">✅ Retirada: Você busca na loja, não precisa colocar endereço.</p>
-
 </section>
 
 <section>
@@ -79,8 +91,8 @@ label{font-size:13px;font-weight:bold;color:#444}
 <b>📸 Instagram:</b> @_brasa_dourada<br>
 <b>💳 Pagamento:</b> Pix, Cartão e Dinheiro
 </div>
-<a href="https://www.instagram.com/_brasa_dourada" style="display:block;background:#111;color:#fff;text-align:center;padding:14px;border-radius:12px;text-decoration:none;font-weight:bold;margin-top:12px">📸 VER NO INSTAGRAM @_brasa_dourada</a>
-<a href="https://maps.google.com/?q=Brasa+Dourada+Estrada+de+Ribamar+km14+Vila+Piçarreira" style="display:block;background:#2563eb;color:#fff;text-align:center;padding:14px;border-radius:12px;text-decoration:none;font-weight:bold;margin-top:10px">📍 COMO CHEGAR - PRAÇA DA PIÇARREIRA</a>
+<a href="https://www.instagram.com/_brasa_dourada" style="display:block;background:#FBBF24;color:#000;text-align:center;padding:14px;border-radius:12px;text-decoration:none;font-weight:bold;margin-top:12px">📸 VER NO INSTAGRAM @_brasa_dourada</a>
+<a href="https://maps.google.com/?q=Brasa+Dourada+Estrada+de+Ribamar+km14+Vila+Piçarreira" style="display:block;background:#fff;color:#111;text-align:center;padding:14px;border-radius:12px;text-decoration:none;font-weight:bold;margin-top:10px;border:1.5px solid #111">📍 COMO CHEGAR - PRAÇA DA PIÇARREIRA</a>
 </section>
 
 <div class="barra">
@@ -99,7 +111,7 @@ const pratos = [
 let carrinho = {};
 function render(){
   document.getElementById('lista').innerHTML = pratos.map((p,i)=>`
-  <div class="card">
+  <div class="card" style="animation-delay:${i*0.1}s">
     <img src="${p.img}">
     <div><h3>${p.nome}</h3><p>${p.desc}</p><div class="preco">Consultar valor no WhatsApp</div></div>
     <div class="qtd"><button onclick="mudar(${i},-1)">-</button><b>${carrinho[i]||0}</b><button onclick="mudar(${i},1)">+</button></div>
@@ -109,64 +121,29 @@ function render(){
 }
 function mudar(i,d){ carrinho[i]=(carrinho[i]||0)+d; if(carrinho[i]<=0) delete carrinho[i]; render(); }
 function trocarTipo(){
-  let tipo = document.getElementById('tipo').value;
-  let bloco = document.getElementById('bloco-endereco');
-  let aviso = document.getElementById('aviso-retirada');
-  if(tipo === 'entrega'){
-    bloco.style.display = 'block';
-    aviso.style.display = 'none';
-  } else {
-    bloco.style.display = 'none';
-    aviso.style.display = 'block';
-    document.getElementById('erro-endereco').style.display = 'none';
-    document.getElementById('endereco').classList.remove('campo-obrigatorio');
-  }
+  let tipo=document.getElementById('tipo').value;
+  document.getElementById('bloco-endereco').style.display = tipo==='entrega' ? 'block' : 'none';
+  document.getElementById('aviso-retirada').style.display = tipo==='entrega' ? 'none' : 'block';
 }
 function pedir(){
-  let nome = document.getElementById('nome').value.trim();
-  let tipo = document.getElementById('tipo').value;
-  let endereco = document.getElementById('endereco').value.trim();
-  let temErro = false;
-
-  // Limpa erros
-  document.getElementById('erro-peixe').style.display = 'none';
-  document.getElementById('erro-nome').style.display = 'none';
-  document.getElementById('erro-endereco').style.display = 'none';
-  document.getElementById('nome').classList.remove('campo-obrigatorio');
-  document.getElementById('endereco').classList.remove('campo-obrigatorio');
-
-  // 1. Tem que escolher peixe
-  if(Object.keys(carrinho).length === 0){
-    document.getElementById('erro-peixe').style.display = 'block';
-    temErro = true;
-    window.scrollTo({top:0, behavior:'smooth'});
-  }
-  // 2. Tem que colocar nome
-  if(nome === ""){
-    document.getElementById('erro-nome').style.display = 'block';
-    document.getElementById('nome').classList.add('campo-obrigatorio');
-    temErro = true;
-  }
-  // 3. Se for ENTREGA, tem que colocar endereço. Se for RETIRADA, não precisa
-  if(tipo === 'entrega' && endereco === ""){
-    document.getElementById('erro-endereco').style.display = 'block';
-    document.getElementById('endereco').classList.add('campo-obrigatorio');
-    temErro = true;
-  }
-
+  let nome=document.getElementById('nome').value.trim();
+  let tipo=document.getElementById('tipo').value;
+  let endereco=document.getElementById('endereco').value.trim();
+  let temErro=false;
+  document.getElementById('erro-peixe').style.display='none';
+  document.getElementById('erro-nome').style.display='none';
+  document.getElementById('erro-endereco').style.display='none';
+  if(Object.keys(carrinho).length===0){ document.getElementById('erro-peixe').style.display='block'; temErro=true; }
+  if(nome===""){ document.getElementById('erro-nome').style.display='block'; temErro=true; }
+  if(tipo==='entrega' && endereco===""){ document.getElementById('erro-endereco').style.display='block'; temErro=true; }
   if(temErro) return;
-
-  let msg = `Oi Brasa Dourada! Quero pedir:%0A%0A`;
-  for(let i in carrinho){ msg += `${carrinho[i]}x ${pratos[i].nome}%0A`; }
-  if(tipo === 'retirada'){
-    msg += `%0A✅ RETIRADA no local%0ANome: ${nome}%0A%0AQual o valor e tempo para buscar?`;
-  } else {
-    msg += `%0A🛵 ENTREGA%0ANome: ${nome}%0AEndereço: ${endereco}%0A%0AQual o valor e taxa de entrega?`;
-  }
+  let msg=`Oi Brasa Dourada! Quero pedir:%0A%0A`;
+  for(let i in carrinho){ msg+=`${carrinho[i]}x ${pratos[i].nome}%0A`; }
+  if(tipo==='retirada'){ msg+=`%0A✅ RETIRADA no local%0ANome: ${nome}%0A%0AQual o valor e tempo para buscar?`; }
+  else{ msg+=`%0A🛵 ENTREGA%0ANome: ${nome}%0AEndereço: ${endereco}%0A%0AQual o valor e taxa de entrega?`; }
   window.open(`https://wa.me/5511979716604?text=${msg}`, '_blank');
 }
-render();
-trocarTipo();
+render(); trocarTipo();
 </script>
 </body>
 </html>
