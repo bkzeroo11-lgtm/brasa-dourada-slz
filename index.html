@@ -3,85 +3,79 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Brasa Dourada - Peixe Assado na Praia | Vila Piçarreira</title>
+<title>Brasa Dourada - Peixe Assado na Brasa</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#FFF7E6;color:#1E293B;padding-bottom:130px;overflow-x:hidden}
+body{background:#FFF8F0;color:#222;padding-bottom:130px;overflow-x:hidden}
 
-/* ANIMAÇÕES PRAIA */
+/* ANIMAÇÕES */
 @keyframes subir{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
 @keyframes pulsar{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}70%{box-shadow:0 0 0 14px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
-@keyframes onda{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
-@keyframes balancar{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
-@keyframes boiar{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes fogo{0%,100%{transform:scale(1) rotate(-2deg)}50%{transform:scale(1.15) rotate(2deg)}}
+@keyframes brilho{0%{background-position:-200px}100%{background-position:200px}}
 @keyframes pop{0%{transform:scale(1)}50%{transform:scale(1.4)}100%{transform:scale(1)}}
 
-header{position:relative;background:linear-gradient(rgba(2,132,199,.35),rgba(2,132,199,.55)),url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1000') center/cover;height:460px;display:flex;align-items:flex-end;overflow:hidden}
-.header-box{padding:22px;width:100%;position:relative;z-index:2}
-.header-box h1{font-size:40px;color:#fff;letter-spacing:1px;text-shadow:0 3px 12px rgba(0,0,0,.6);animation:subir .6s ease}
-.header-box h1 span{color:#FDE68A}
-.header-box p{color:#fff;margin-top:6px;text-shadow:0 1px 6px rgba(0,0,0,.6)}
-.coqueiro{font-size:42px;display:inline-block;animation:balancar 2.5s infinite;transform-origin:bottom}
-.badge{background:#FDE68A;color:#0C4A6E;padding:7px 14px;border-radius:20px;font-size:12px;font-weight:bold;display:inline-block;margin-top:10px}
-.ondas{position:absolute;bottom:-1px;left:0;width:200%;height:55px;background:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 60"><path fill="%23FFF7E6" d="M0,30 Q150,0 300,30 T600,30 T900,30 T1200,30 L1200,60 L0,60 Z"/></svg>') repeat-x;background-size:600px 55px;animation:onda 6s linear infinite}
+header{background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=1000') center/cover;height:430px;display:flex;align-items:flex-end}
+.header-box{padding:22px;width:100%}
+.header-box h1{font-size:38px;color:#FBBF24;letter-spacing:1px;text-shadow:0 2px 10px rgba(0,0,0,.8);animation:subir .6s ease}
+.header-box p{color:#fff;margin-top:6px}
+.fogo{font-size:38px;display:inline-block;animation:fogo 1.2s infinite}
+.badge{background:linear-gradient(90deg,#FBBF24,#EA580C);color:#000;padding:7px 14px;border-radius:20px;font-size:12px;font-weight:bold;display:inline-block;margin-top:10px}
 
 section{padding:20px}
-h2{margin-bottom:12px;color:#0C4A6E;font-size:22px}
-h2 span{color:#0EA5E9}
-.card{background:#fff;border-radius:18px;padding:12px;margin-bottom:14px;box-shadow:0 4px 14px rgba(14,165,233,.12);display:flex;gap:12px;align-items:center;animation:subir .5s ease both;border:1.5px solid #E0F2FE;transition:.2s}
+h2{margin-bottom:12px;color:#7C2D12;font-size:22px}
+.card{background:#fff;border-radius:16px;padding:12px;margin-bottom:14px;box-shadow:0 4px 14px rgba(0,0,0,.08);display:flex;gap:12px;align-items:center;animation:subir .5s ease both;border-left:5px solid #FBBF24;transition:.2s}
 .card:active{transform:scale(.98)}
-.card img{width:88px;height:88px;object-fit:cover;border-radius:14px}
-.card h3{font-size:16px;color:#0C4A6E}
-.card p{font-size:13px;color:#64748B}
-.preco{font-weight:bold;color:#F97316}
+.card img{width:88px;height:88px;object-fit:cover;border-radius:12px;transition:.3s}
+.card:hover img{transform:scale(1.08)}
+.card h3{font-size:16px;color:#111}
+.card p{font-size:13px;color:#666}
+.preco{font-weight:bold;color:#EA580C}
 .qtd{display:flex;gap:8px;align-items:center;margin-left:auto}
-.qtd button{width:36px;height:36px;border-radius:50%;border:none;background:#0EA5E9;color:#fff;font-size:22px}
+.qtd button{width:36px;height:36px;border-radius:50%;border:none;background:#111;color:#FBBF24;font-size:22px}
 .qtd b{font-size:17px;animation:pop .2s ease}
-.qtd button:active{transform:scale(.9);background:#F97316}
+.qtd button:active{transform:scale(.9);background:#EA580C;color:#fff}
 
-.info{background:linear-gradient(135deg,#0EA5E9,#0284C7);color:#fff;padding:18px;border-radius:18px;line-height:1.7;font-size:14px;box-shadow:0 6px 18px rgba(14,165,233,.3)}
-.info b{color:#FDE68A}
-.barra{position:fixed;bottom:0;left:0;right:0;background:#0C4A6E;color:#fff;padding:14px;text-align:center;border-top:3px solid #FDE68A}
+.info{background:#111;color:#fff;padding:18px;border-radius:16px;line-height:1.7;font-size:14px}
+.info b{color:#FBBF24}
+.barra{position:fixed;bottom:0;left:0;right:0;background:#111;color:#fff;padding:14px;text-align:center;border-top:3px solid #FBBF24}
 .barra button{background:#25D366;color:#fff;border:0;padding:15px;border-radius:14px;font-weight:bold;font-size:17px;width:100%;margin-top:8px;animation:pulsar 2s infinite}
-input,select{width:100%;padding:13px;border-radius:12px;border:1.5px solid #BAE6FD;margin-top:10px;font-size:15px;background:#fff}
-input:focus{border-color:#0EA5E9;outline:none}
+input,select{width:100%;padding:13px;border-radius:12px;border:1.5px solid #E5E7EB;margin-top:10px;font-size:15px;background:#fff}
+input:focus{border-color:#FBBF24;outline:none}
 .erro{color:#DC2626;font-size:13px;margin-top:6px;display:none;font-weight:bold}
-.destaque{background:#fff;border:2px dashed #0EA5E9;padding:18px;border-radius:18px;text-align:center;margin:20px;color:#0C4A6E}
-.destaque span{color:#F97316;font-size:20px;font-weight:bold}
-.emoji-boia{display:inline-block;animation:boiar 2s infinite}
+.destaque{background:linear-gradient(135deg,#111,#7C2D12);color:#fff;padding:20px;border-radius:16px;text-align:center;margin:20px;position:relative;overflow:hidden}
+.destaque::after{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(90deg,transparent,rgba(251,191,36,.25),transparent);background-size:200px 100%;animation:brilho 2.5s infinite}
+.destaque span{color:#FBBF24;font-size:20px;font-weight:bold}
 </style>
 </head>
 <body>
 
-<header>
-<div class="header-box">
-<h1>🌴 BRASA <span>DOURADA</span></h1>
-<p>🏖️ Peixe assado na Brasa, com clima de praia</p>
+<header><div class="header-box">
+<h1><span class="fogo">🔥</span> BRASA DOURADA</h1>
+<p>Peixe assado na Brasa</p>
 <p>🐟 Cortes selecionados e Tambaqui já SEM ESPINHA</p>
-<span class="badge">⭐ SÁB, DOM E FERIADOS • VILA PIÇARREIRA</span>
-</div>
-<div class="ondas"></div>
-</header>
+<span class="badge">⭐ SÁB, DOM E FERIADOS</span>
+</div></header>
 
-<div class="destaque"><span class="emoji-boia">🐟</span> Peixe fresco, na brasa, na hora.<br><span>Da praia direto pra sua mesa 🔥</span><br><small style="color:#64748B">Farofa, vinagrete e limão inclusos</small></div>
+<div class="destaque">Nosso compromisso é entregar qualidade<br>do começo ao fim. <span>🔥</span><br><small>Peixe fresco, na brasa, na hora.</small></div>
 
 <section>
-<h2>🐟 <span>1.</span> Escolha seu peixe</h2>
-<p style="font-size:13px;color:#64748B;margin-bottom:12px">Toque em + para adicionar. 🏖️</p>
+<h2>🐟 1. Escolha seu peixe</h2>
+<p style="font-size:13px;color:#666;margin-bottom:12px">Toque em + para adicionar. Acompanha farofa, vinagrete e limão.</p>
 <div id="lista"></div>
 <div id="erro-peixe" class="erro">⚠️ Escolha pelo menos 1 peixe para continuar.</div>
 
-<h2 style="margin-top:20px">📝 <span>2.</span> Seus dados</h2>
-<label style="font-size:13px;font-weight:bold;color:#0C4A6E">Como vai ser? *</label>
+<h2 style="margin-top:20px">📝 2. Seus dados</h2>
+<label style="font-size:13px;font-weight:bold">Como vai ser? *</label>
 <select id="tipo" onchange="trocarTipo()">
 <option value="retirada">🏃 RETIRADA no local - Estrada de Ribamar km 14</option>
 <option value="entrega">🛵 ENTREGA - Vou informar meu endereço</option>
 </select>
-<label style="margin-top:12px;display:block;font-size:13px;font-weight:bold;color:#0C4A6E">Seu nome *</label>
+<label style="margin-top:12px;display:block;font-size:13px;font-weight:bold">Seu nome *</label>
 <input id="nome" placeholder="Ex: Maria">
 <div id="erro-nome" class="erro">⚠️ Coloque seu nome para finalizar.</div>
 <div id="bloco-endereco" style="display:none">
-<label style="margin-top:12px;display:block;font-size:13px;font-weight:bold;color:#0C4A6E">Endereço para entrega *</label>
+<label style="margin-top:12px;display:block;font-size:13px;font-weight:bold">Endereço para entrega *</label>
 <input id="endereco" placeholder="Rua, número, bairro">
 <div id="erro-endereco" class="erro">⚠️ Para entrega, coloque seu endereço completo.</div>
 </div>
@@ -97,11 +91,9 @@ input:focus{border-color:#0EA5E9;outline:none}
 <b>📸 Instagram:</b> @_brasa_dourada<br>
 <b>💳 Pagamento:</b> Pix, Cartão e Dinheiro
 </div>
-<a href="https://www.instagram.com/_brasa_dourada" style="display:block;background:#FDE68A;color:#0C4A6E;text-align:center;padding:14px;border-radius:14px;text-decoration:none;font-weight:bold;margin-top:12px">📸 VER NO INSTAGRAM @_brasa_dourada</a>
-<a href="https://maps.google.com/?q=Brasa+Dourada+Estrada+de+Ribamar+km14+Vila+Piçarreira" style="display:block;background:#fff;color:#0C4A6E;text-align:center;padding:14px;border-radius:14px;text-decoration:none;font-weight:bold;margin-top:10px;border:2px solid #0EA5E9">📍 COMO CHEGAR - PRAÇA DA PIÇARREIRA</a>
+<a href="https://www.instagram.com/_brasa_dourada" style="display:block;background:#FBBF24;color:#000;text-align:center;padding:14px;border-radius:12px;text-decoration:none;font-weight:bold;margin-top:12px">📸 VER NO INSTAGRAM @_brasa_dourada</a>
+<a href="https://maps.google.com/?q=Brasa+Dourada+Estrada+de+Ribamar+km14+Vila+Piçarreira" style="display:block;background:#fff;color:#111;text-align:center;padding:14px;border-radius:12px;text-decoration:none;font-weight:bold;margin-top:10px;border:1.5px solid #111">📍 COMO CHEGAR - PRAÇA DA PIÇARREIRA</a>
 </section>
-
-<div style="text-align:center;padding:0 20px 20px;font-size:28px">🌴 🏖️ 🐟 🦐 🍋 🌊</div>
 
 <div class="barra">
 <div id="resumo">Nenhum item selecionado</div>
